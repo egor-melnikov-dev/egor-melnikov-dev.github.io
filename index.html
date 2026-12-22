@@ -1,11 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Ana sayfa</title>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="src/css/ozel.css">
 </head>
-<body>
-  <h1>Start</h1>
+
+<body class="bg-dark">
+  <div class="container-fluid">
+    <header class="row bg-warning mb-4">
+      <div class="col-12 col-lg-8 offset-lg-2">
+        <div class="header">
+          <a href="index.html" class="logo" title="Ana sayfa">Logo</a>
+
+          <!-- <div class="links">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+              <span class="navbar-toggler-icon">Hj</span>
+            </button> -->
+          <ul class="links collapse navbar-collapse" id="mainNab">
+            <li><a href="index.html" title="Ana sayfa">Ana sayfa</a></li>
+            <li><a href="src/pages/iletisim.html" title="İletişim">İletişim</a></li>
+            <li><a href="src/pages/hakkimda.html" title="Hakkımda">Hakkımda</a></li>
+          </ul>
+          <!-- </div> -->
+        </div>
+      </div>
+
+    </header>
+    <main class="row">
+      <div class="col-12 col-lg-8 offset-lg-2">
+        <section>
+          <h1 class="text-primary">Teknoloji, Yazılım ve Oyun Dünyasına Hoş Geldiniz!</h1>
+          <p class="text-secondary">Bilgisayar Programcılığı öğrencisi olarak yazılım geliştirme, web teknolojileri ve
+            dijital dünyayla ilgileniyorum. Bu sitede öğrendiklerimi, kişisel deneyimlerimi ve ilgi duyduğum konular
+            hakkındaki düşüncelerimi paylaşıyorum.</p>
+          <p class="text-secondary">Burada hem eğitim sürecime dair yazılara hem de oyun dünyasından değerlendirmelere
+            ulaşabilirsiniz.</p>
+        </section>
+        <section>
+          <h2><a href="src/pages/blog.html" class="text-decoration-none">Blog Yazıları</a></h2>
+          <div class="blog-cards d-flex flex-direction-row gap-3">
+            <article class="card">
+              <a class="" href="src/pages/blog/deadlock.html">
+                <img src="assets/img/deadlock.jpg" alt="Deadlock yazının sayfasın görseli">
+                <div>
+                  <h3 class="text-primary">Deadlock</h3>
+                  <p class="text-secondary">Deadlock’u, oyun mekaniklerini, savaşların özelliklerini ve oyunu ilginç
+                    kılan unsurları tanıma.</p>
+                </div>
+              </a>
+            </article>
+            <article class="card">
+              <a class="" href="src/pages/blog/donem-degerlendirmesi.html">
+                <img src="" alt="Dönem değerlendirimin sayfasın görseli">
+                <div>
+                  <h3 class="text-primary">Dönem degerlendirmesi</h3>
+                  <p class="text-secondary">Bu dönem boyunca öğrendiğim konular, karşılaştığım zorluklar ve bilgisayar
+                    programcılığı eğitimimde edindiğim deneyimler.</p>
+                </div>
+              </a>
+            </article>
+            <article class="card">
+              <a class="" href="src/pages/blog/deadlock-rat-king.html">
+                <img src="assets/img/deadlock-rat-king.jpg" alt="Rat King görseli">
+                <div>
+                  <h3 class="text-primary">Deadlock - Rat King</h3>
+                  <p class="text-secondary">Deadlock evrenindeki Rat King'e odaklanan bir inceleme. Karakterin
+                    özellikleri, oynanıştaki rolü ve dikkat çeken yönleri.</p>
+                </div>
+              </a>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
 </body>
+
 </html>
