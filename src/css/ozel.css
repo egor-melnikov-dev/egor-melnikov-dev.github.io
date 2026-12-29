@@ -1,4 +1,5 @@
 :root {
+  --main-bg-color: #272727;
   --pd-md: 8px;
   --focus-outline: rgb(105, 105, 105);
   --transition-time: 0.4s;
@@ -20,7 +21,9 @@ ul {
   --color: var(--hd-link-active-color);
 
   & .nav-link {
-    color: #272727;
+    --bg-color: var(--main-bg-color);
+
+    color: var(--bg-color);
     font-weight: 600;
     padding: 8px 12px;
     border-radius: 6px;
@@ -28,12 +31,12 @@ ul {
       background-color var(--transition-time), color var(--transition-time);
 
     &:hover {
-      background-color: #272727;
+      background-color: var(--bg-color);
       color: var(--color);
     }
 
     .active {
-      color: #272727;
+      color: var(--bg-color);
       text-decoration: underline;
       text-underline-offset: 4px;
 
@@ -111,10 +114,10 @@ article.card {
   --shadow-transition: #111;
   --shadow-transition-time: calc(var(--transition-time) * 0.5);
 
-  --bg-dark: #272727;
+  --bg-color: --main-bg-color;
   display: flex;
   min-width: 300px;
-  background-color: var(--bg-dark);
+  background-color: var(--bg-color);
   box-shadow: 0 4px 10px var(--shadow-color);
   min-width: 300px;
   max-width: 300px;
@@ -167,7 +170,28 @@ article.card {
   }
 }
 
+.btn-primary-custom {
+  --bg-color: var(--main-bg-color);
+  --color: var(--hd-link-active-color);
+  --border-color: var(--focus-outline);
+
+  background-color: var(--bg-color);
+  /* background-color: transparent; */
+  color: var(--color);
+
+  border: none;
+  border: 2px solid var(--border-color);
+  border-radius: 0.5rem;
+  font-weight: 500;
+}
+
+.btn-close {
+  background-image: none;
+}
+
 .modal {
+  --bg-color: var(--main-bg-color);
+  --color: var(--hd-link-active-color);
 
   & .modal-header,
   .modal-body {
@@ -176,6 +200,44 @@ article.card {
 
   & .modal-dialog {
     max-width: 60vw;
+  }
+
+  & .modal-content {
+    background-color: var(--bg-color);
+  }
+
+  & .modal-header {
+    & h3 {
+      color: var(--color);
+    }
+
+    & button {
+      width: 32px;
+      height: 32px;
+      display: flex;
+      padding: 0;
+      margin: 0;
+    }
+
+    & svg {
+      width: 100%;
+      height: 100%;
+      fill: var(--color);
+    }
+  }
+
+  button:is(.carousel-control-next,
+    .carousel-control-prev) {
+    & svg {
+      background-image: none;
+      width: 32px;
+      height: 32px;
+      fill: var(--color);
+    }
+
+    & .carousel-control-prev-icon {
+      transform: rotate(180deg);
+    }
   }
 
   & img {
