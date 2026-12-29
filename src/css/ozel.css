@@ -189,6 +189,16 @@ article.card {
   background-image: none;
 }
 
+.navbar-toggler-icon {
+  background-image: none;
+  width: 32px;
+  height: 32px;
+
+  & path {
+    stroke: var(--main-bg-color);
+  }
+}
+
 .modal {
   --bg-color: var(--main-bg-color);
   --color: var(--hd-link-active-color);
